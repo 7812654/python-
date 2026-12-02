@@ -1,5 +1,5 @@
-a = bool(int(input()))
-if a == True:
-    print("Hello World!")
+my_list = []
+if my_list == []:
+    print("my_list is empty!")
 else:
-    print("Erros!")
+    print("my_list is not empty!")
