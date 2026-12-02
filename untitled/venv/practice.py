@@ -1,2 +1,5 @@
-x,y,z,k = map(int,input().split())
-print(int(x + y)*(z - k))
+a = bool(int(input()))
+if a == True:
+    print("Hello World!")
+else:
+    print("Erros!")
