@@ -1,3 +1,3 @@
-s1 = input()
+s1 = input().split()
 s2 = input()
-print(s1 == s2,s1.lower() == s2.lower(),sep="\n")
+print(s2 in s1)
