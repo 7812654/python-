@@ -1,6 +1,5 @@
-name = input()
-password = input()
-if name == 'admis' and password == 'Nowcoder666':
-    print("Welcome!")
-else:
-    print("user id or password is not correct!")
+my_list = ['P','y','t','h','o','n']
+print("Here is the original list:")
+print(my_list)
+print()
+print("The number that my_list has is:",int(len(my_list)),sep='\n')
