@@ -1,6 +1,5 @@
-a = int(input())
-b = int(input())
-c = a + b
-d = a - b
-print(c)
-print(d)
+x = int(input())
+y = int(input())
+a = x * y
+b = x ** y
+print(a,b,sep="\n")
