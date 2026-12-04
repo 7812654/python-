@@ -1,18 +1,22 @@
-
-# @param target int整型
-# @param array int整型二维数组
-# @return bool布尔型
+class TreeNode:
+    def __init__(self, x):
+        self.val = x
+        self.left = None
+        self.right = None
+# 代码中的类名、方法名、参数名已经指定，请勿修改，直接返回方法规定的值即可
+# @param root TreeNode类 
+# @return int整型一维数组
 #
 class Solution:
-    def Find(self , target: int, array: List[List[int]]) -> bool:
+    def qianxu(self,list:List[int],root:TreeNode):
+        if root == None:
+            return
+        else:
+            list.append(root.val)
+            self.qianxu(list, root.left)
+            self.qianxu(list, root.right)
+    def preorderTraversal(self , root: TreeNode) -> List[int]:
         # write code here
-        i = len(array) - 1 #行数，len(array[0]表示列数
-        j = 0
-        while i >= 0 and j < len(array[0]):
-            if target > array[i][j]:
-                j += 1
-            elif target < array[i][j]:
-                i -= 1
-            else:
-                return True
-        return False
+        list = []
+        self.qianxu(list,root)
+        return list
