@@ -1,4 +1,6 @@
-users_list = ['Niuniu','Niumei','Niu Ke Le']
-for i in users_list:
-    print('Hi, %s! Welcome to Nowcoder!'%i)
-print("Happy Programmers' Day to everyone!")
+import sys
+data =sys.stdin.buffer.read().split()
+for i in range(0,len(data),2):
+    a = int(data[i])
+    b = int(data[i+1])
+    print(a+b)
